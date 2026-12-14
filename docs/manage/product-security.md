@@ -49,7 +49,7 @@ Our security practices are aligned with widely accepted standards and frameworks
                 (<a href="https://cvemon.intruder.io/cves/CVE-2026-49844">CVE-2026-49844</a>)
             </td>
             <td>Not directly impacted as we do not use Log4j's MapMessage for logging.</td>
-            <td>7.235</td>
+            <td>7.227</td>
             <td>7.243</td>
         </tr>
     </tbody>
